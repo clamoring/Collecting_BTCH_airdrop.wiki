@@ -1,11 +1,3 @@
-How to Collect the BTCH Airdrop
+### How to Collect the BTCH Airdrop
 
-Who  
-
-What  
-
-When  
-
-Where  
-
-How  
+Download Agama from [Komodo](https://www.komodoplatform.com/en/downloads).
