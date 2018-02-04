@@ -13,7 +13,7 @@ Once you have your WIF download and install the [Agama wallet](https://www.komod
 Choose BTCH from the drop down menu.
 ![select_coin](https://github.com/clamoring/Collecting_BTCH_airdrop/blob/master/select_coin.png "select coin")
 
-Select 'lite' mode.
+Select 'lite' mode and click 'Activate Coin'.
 ![select_lite](https://github.com/clamoring/Collecting_BTCH_airdrop/blob/master/select_lite.png "select lite")
 
 Input your WIF and click the 'Sign In' button.
