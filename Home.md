@@ -6,9 +6,15 @@ The first thing you need to know is that you need your private key from your Hus
 
 The actual WIF is the first part of that first line. It starts with 'KwN'. That is the WIF for the transparent address (taddr) listed, which starts with 't1UM'. This example shows two WIFs and their associated taddrs.
 
-Once you have your WIF:
+Once you have your WIF download and install the [Agama wallet](https://www.komodoplatform.com/en/downloads) from Komodo. 
 
-* Download and install the [Agama wallet](https://www.komodoplatform.com/en/downloads) from Komodo.
+![first_screen](https://github.com/clamoring/Collecting_BTCH_airdrop/blob/master/first_screen.png "first screen")
 
-* 
+select coin
+select lite
+input WIF
 
+how to see Hush
+experimental settings
+
+add hush
