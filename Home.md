@@ -16,7 +16,7 @@ Choose BTCH from the drop down menu.
 Select 'lite' mode.
 ![select_lite](https://github.com/clamoring/Collecting_BTCH_airdrop/blob/master/select_lite.png "select lite")
 
-Input your WIF.
+Input your WIF and click the 'Sign In' button.
 ![input_WIF](https://github.com/clamoring/Collecting_BTCH_airdrop/blob/master/input_WIF.png "input WIF")
 
 
