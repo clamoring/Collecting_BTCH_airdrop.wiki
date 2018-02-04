@@ -4,7 +4,7 @@ The first thing you need to know is that you need your private key from your Hus
 
 ![WIF](https://github.com/clamoring/Collecting_BTCH_airdrop/blob/master/private_key_file.png "WIF")
 
-The actual WIF is the first part of that first line. It starts with K and ends with z. That is the WIF for the transparent address (taddr) listed. This example shows two WIFs and their associated taddrs. 
+The actual WIF is the first part of that first line. It starts with KWN. That is the WIF for the transparent address (taddr) listed. This example shows two WIFs and their associated taddrs. 
 
 * Download and install the [Agama wallet](https://www.komodoplatform.com/en/downloads) from Komodo.
 
