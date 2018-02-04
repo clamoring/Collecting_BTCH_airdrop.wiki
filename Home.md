@@ -4,14 +4,9 @@ The first thing you need to know is that you need your private key from your Hus
 
 ![WIF](https://github.com/clamoring/Collecting_BTCH_airdrop/blob/master/private_key_file.png "WIF")
 
+The actual WIF is the first part of that first line. 
+
 * Download and install the [Agama wallet](https://www.komodoplatform.com/en/downloads) from Komodo.
 
 * 
 
-Inline-style: 
-![alt text](https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Logo Title Text 1")
-
-Reference-style: 
-![alt text][logo]
-
-[logo]: https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Logo Title Text 2"
