@@ -22,7 +22,7 @@ Input your WIF and click the 'Sign In' button.
 
 
 ### How to see Hush 
-Hush isn't on by default in Agama. Go to Experimental Settings in Settings and toggle it ON.
+Hush isn't on by default in Agama. Go to 'Enable Experimental Features' in 'Wallet Settings' and toggle it ON.
 ![experimental_settings](https://github.com/clamoring/Collecting_BTCH_airdrop/blob/master/experimental_settings.png "experimental settings")
 
 Now you should be able to add Hush to your Agama wallet.
