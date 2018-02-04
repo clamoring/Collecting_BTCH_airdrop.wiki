@@ -8,6 +8,8 @@ The actual WIF is the first part of that first line. It starts with 'KwN'. That 
 
 Once you have your WIF download and install the [Agama wallet](https://www.komodoplatform.com/en/downloads) from Komodo. 
 
+Start by clicking 'Activate Coin'. (You can also select BTCH from the Lite menu if you want.)
+
 ![first_screen](https://github.com/clamoring/Collecting_BTCH_airdrop/blob/master/first_screen.png "first screen")
 
 Choose BTCH from the drop down menu.
