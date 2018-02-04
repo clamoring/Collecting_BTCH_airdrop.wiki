@@ -10,19 +10,20 @@ Once you have your WIF download and install the [Agama wallet](https://www.komod
 
 ![first_screen](https://github.com/clamoring/Collecting_BTCH_airdrop/blob/master/first_screen.png "first screen")
 
-select coin ![select_coin](https://github.com/clamoring/Collecting_BTCH_airdrop/blob/master/select_coin.png "select coin")
+Choose BTCH from the drop down menu.
+![select_coin](https://github.com/clamoring/Collecting_BTCH_airdrop/blob/master/select_coin.png "select coin")
 
-select lite ![select_lite](https://github.com/clamoring/Collecting_BTCH_airdrop/blob/master/select_lite.png "select lite")
+Select 'lite' mode.
+![select_lite](https://github.com/clamoring/Collecting_BTCH_airdrop/blob/master/select_lite.png "select lite")
 
-input WIF ![input_WIF](https://github.com/clamoring/Collecting_BTCH_airdrop/blob/master/input_WIF.png "input WIF")
+Input your WIF.
+![input_WIF](https://github.com/clamoring/Collecting_BTCH_airdrop/blob/master/input_WIF.png "input WIF")
+
 
 
 ### How to see Hush 
 Hush isn't on by default in Agama. Go to Experimental Settings in Settings and toggle it ON.
-![experimental_settings](https://github.com/clamoring/Collecting_BTCH_airdrop/blob/master/experimental_settings.png "first screen")
+![experimental_settings](https://github.com/clamoring/Collecting_BTCH_airdrop/blob/master/experimental_settings.png "experimental settings")
 
-experimental settings ![add_hush](https://github.com/clamoring/Collecting_BTCH_airdrop/blob/master/add_hush.png "first screen")
-
-
-add hush ![first_screen](https://github.com/clamoring/Collecting_BTCH_airdrop/blob/master/first_screen.png "first screen")
-
+Now you should be able to add Hush to your Agama wallet.
+![add_hush](https://github.com/clamoring/Collecting_BTCH_airdrop/blob/master/add_hush.png "first screen")
